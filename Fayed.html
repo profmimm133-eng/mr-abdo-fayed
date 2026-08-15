@@ -1,0 +1,654 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>أكاديمية الجينرال | مستر عبد الله فايد - خبير التاريخ والدراسات الاجتماعية</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <meta name="description" content="انضم إلى أكاديمية الجينرال مع مستر عبد الله فايد، خبير مادة التاريخ والدراسات الاجتماعية للثانوية العامة والبكالوريا. شرح قائم على الفهم وربط الأحداث، متابعة دورية لأولياء الأمور، وتدريب مكثف على الأسئلة. احجز مكانك الآن!">
+    <meta name="keywords" content="مستر عبد الله فايد, الجينرال, التاريخ مع الجينرال, ثانوية عامة 2027, دراسات اجتماعية, تاريخ ثانوية عامة, دروس تاريخ اونلاين, حجز دروس تاريخ, بكالوريا, شرح تاريخ فهم مش حفظ">
+    
+    <style>
+        :root {
+            --primary: #1e3c72;
+            --primary-dark: #102a56;
+            --secondary: #d4af37; /* Gold accent */
+            --secondary-light: #f3e5ab;
+            --accent-red: #c0392b;
+            --bg-light: #f8fafc;
+            --text-dark: #1e293b;
+            --text-muted: #64748b;
+            --white: #ffffff;
+            --whatsapp-color: #25d366;
+            --telegram-color: #0088cc;
+            --shadow-sm: 0 4px 6px -1px rgba(0,0,0,0.05);
+            --shadow-md: 0 10px 15px -3px rgba(0,0,0,0.1);
+            --shadow-lg: 0 20px 25px -5px rgba(0,0,0,0.15);
+            --radius: 16px;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Cairo', sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: var(--bg-light);
+            color: var(--text-dark);
+            line-height: 1.7;
+            overflow-x: hidden;
+        }
+
+        /* Top Banner Announcement */
+        .announcement-bar {
+            background: linear-gradient(135deg, var(--accent-red), #962d22);
+            color: var(--white);
+            text-align: center;
+            padding: 10px 15px;
+            font-weight: 700;
+            font-size: 0.95rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .announcement-bar i {
+            color: #f1c40f;
+            animation: pulse 1.5s infinite;
+        }
+
+        /* Header / Navbar */
+        header {
+            background-color: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: var(--shadow-sm);
+            padding: 15px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            text-decoration: none;
+        }
+
+        .logo-icon {
+            width: 48px;
+            height: 48px;
+            background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+            color: var(--secondary);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            border: 2px solid var(--secondary);
+        }
+
+        .logo-text {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .logo-text h1 {
+            font-size: 1.3rem;
+            font-weight: 800;
+            color: var(--primary);
+            line-height: 1.2;
+        }
+
+        .logo-text span {
+            font-size: 0.8rem;
+            color: var(--secondary);
+            font-weight: 700;
+        }
+
+        .nav-btn {
+            background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+            color: var(--white);
+            padding: 10px 22px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 0.95rem;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 12px rgba(30, 60, 114, 0.2);
+        }
+
+        .nav-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 18px rgba(30, 60, 114, 0.3);
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            color: var(--white);
+            padding: 80px 5% 100px;
+            text-align: center;
+            position: relative;
+            clip-path: polygon(0 0, 100% 0, 100% 92%, 0 100%);
+        }
+
+        .hero-badge {
+            display: inline-block;
+            background-color: rgba(212, 175, 55, 0.2);
+            border: 1px solid var(--secondary);
+            color: var(--secondary);
+            padding: 6px 20px;
+            border-radius: 50px;
+            font-size: 0.9rem;
+            font-weight: 700;
+            margin-bottom: 20px;
+        }
+
+        .hero h2 {
+            font-size: 2.8rem;
+            font-weight: 900;
+            margin-bottom: 15px;
+            line-height: 1.3;
+        }
+
+        .hero h2 span {
+            color: var(--secondary);
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 750px;
+            margin: 0 auto 35px;
+            color: #e2e8f0;
+            font-weight: 500;
+        }
+
+        .hero-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            padding: 14px 28px;
+            border-radius: 12px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 1.05rem;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            transition: all 0.3s ease;
+            cursor: pointer;
+            border: none;
+        }
+
+        .btn-gold {
+            background: linear-gradient(135deg, #d4af37, #f39c12);
+            color: #102a56;
+            box-shadow: 0 4px 15px rgba(212, 175, 55, 0.4);
+        }
+
+        .btn-gold:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(212, 175, 55, 0.6);
+        }
+
+        .btn-whatsapp {
+            background-color: var(--whatsapp-color);
+            color: var(--white);
+            box-shadow: 0 4px 15px rgba(37, 211, 102, 0.3);
+        }
+
+        .btn-whatsapp:hover {
+            background-color: #20ba5a;
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(37, 211, 102, 0.5);
+        }
+
+        .btn-telegram {
+            background-color: var(--telegram-color);
+            color: var(--white);
+            box-shadow: 0 4px 15px rgba(0, 136, 204, 0.3);
+        }
+
+        .btn-telegram:hover {
+            background-color: #0077b5;
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(0, 136, 204, 0.5);
+        }
+
+        /* Features Section */
+        .features {
+            padding: 60px 5%;
+            margin-top: -50px;
+            position: relative;
+            z-index: 10;
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .feature-card {
+            background: var(--white);
+            padding: 35px 25px;
+            border-radius: var(--radius);
+            box-shadow: var(--shadow-md);
+            text-align: center;
+            transition: all 0.3s ease;
+            border-top: 4px solid var(--primary);
+        }
+
+        .feature-card:hover {
+            transform: translateY(-8px);
+            box-shadow: var(--shadow-lg);
+            border-top-color: var(--secondary);
+        }
+
+        .feature-icon {
+            width: 70px;
+            height: 70px;
+            background-color: #eef2ff;
+            color: var(--primary);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.8rem;
+            margin: 0 auto 20px;
+            transition: all 0.3s ease;
+        }
+
+        .feature-card:hover .feature-icon {
+            background-color: var(--primary);
+            color: var(--secondary);
+        }
+
+        .feature-card h3 {
+            font-size: 1.3rem;
+            margin-bottom: 12px;
+            color: var(--primary-dark);
+            font-weight: 800;
+        }
+
+        .feature-card p {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+
+        /* Philosophy Section */
+        .philosophy {
+            padding: 80px 5%;
+            background-color: var(--white);
+        }
+
+        .section-container {
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .section-title h2 {
+            font-size: 2.2rem;
+            color: var(--primary);
+            font-weight: 800;
+            margin-bottom: 10px;
+        }
+
+        .section-title p {
+            color: var(--secondary);
+            font-weight: 700;
+            font-size: 1.1rem;
+        }
+
+        .philosophy-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .ph-box {
+            background-color: var(--bg-light);
+            padding: 30px;
+            border-radius: var(--radius);
+            border-right: 5px solid var(--secondary);
+            box-shadow: var(--shadow-sm);
+        }
+
+        .ph-box h4 {
+            font-size: 1.25rem;
+            color: var(--primary);
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .ph-box h4 i {
+            color: var(--secondary);
+        }
+
+        /* Call To Action & Form Section */
+        .cta-section {
+            padding: 80px 5%;
+            background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
+            text-align: center;
+        }
+
+        .cta-card {
+            background: var(--white);
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 50px 30px;
+            border-radius: 24px;
+            box-shadow: var(--shadow-lg);
+            border: 2px solid rgba(212, 175, 55, 0.3);
+        }
+
+        .cta-card h2 {
+            font-size: 2rem;
+            color: var(--primary);
+            margin-bottom: 15px;
+            font-weight: 800;
+        }
+
+        .cta-card p {
+            color: var(--text-muted);
+            font-size: 1.1rem;
+            margin-bottom: 30px;
+        }
+
+        /* Floating Contact Buttons */
+        .floating-social {
+            position: fixed;
+            bottom: 25px;
+            right: 25px;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            z-index: 999;
+        }
+
+        .float-btn {
+            width: 55px;
+            height: 55px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--white);
+            font-size: 1.6rem;
+            box-shadow: var(--shadow-lg);
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+
+        .float-btn:hover {
+            transform: scale(1.1);
+        }
+
+        .float-wa { background-color: var(--whatsapp-color); }
+        .float-tg { background-color: var(--telegram-color); }
+
+        /* Footer */
+        footer {
+            background-color: var(--primary-dark);
+            color: var(--white);
+            padding: 50px 5% 20px;
+            text-align: center;
+        }
+
+        .footer-content {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding-bottom: 30px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .footer-logo {
+            font-size: 1.8rem;
+            font-weight: 800;
+            color: var(--secondary);
+            margin-bottom: 15px;
+        }
+
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin: 25px 0;
+            flex-wrap: wrap;
+        }
+
+        .footer-bottom {
+            padding-top: 25px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .copyright {
+            font-size: 0.9rem;
+            color: #94a3b8;
+        }
+
+        /* Designer Badge Button */
+        .designer-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            background: linear-gradient(135deg, #0f172a, #1e293b);
+            color: var(--secondary);
+            padding: 10px 22px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 0.9rem;
+            border: 1px solid var(--secondary);
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+        }
+
+        .designer-btn:hover {
+            background: var(--secondary);
+            color: var(--primary-dark);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 18px rgba(212, 175, 55, 0.4);
+        }
+
+        .designer-btn i {
+            font-size: 1.1rem;
+        }
+
+        /* Animations */
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.15); }
+            100% { transform: scale(1); }
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero h2 { font-size: 2rem; }
+            .hero p { font-size: 1rem; }
+            .hero-buttons { flex-direction: column; }
+            .btn { width: 100%; justify-content: center; }
+            header { padding: 12px 4%; }
+            .logo-text h1 { font-size: 1.1rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Top Announcement Bar -->
+    <div class="announcement-bar">
+        <i class="fa-solid fa-gift"></i>
+        <span>عرض خاص: أسبوعين مجاناً عند البداية من 15/8 وحتى 1/9 لتخفيف العبء عن أولياء الأمور!</span>
+    </div>
+
+    <!-- Header Section -->
+    <header>
+        <a href="#" class="logo">
+            <div class="logo-icon">
+                <i class="fa-solid fa-monument"></i>
+            </div>
+            <div class="logo-text">
+                <h1>أكاديمية الجينرال</h1>
+                <span>مستر عبد الله فايد</span>
+            </div>
+        </a>
+        <a href="https://docs.google.com/forms/d/1mA4z9Q3GwcpD5JTvIryELaN7W9V8-DfYKElwrzGjE9Q/viewform" target="_blank" class="nav-btn">
+            <i class="fa-solid fa-pen-to-square"></i> احجز الآن
+        </a>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <span class="hero-badge"><i class="fa-solid fa-star"></i> التميز في التاريخ والدراسات الاجتماعية</span>
+        <h2>البداية الصح بتفرق في آخر السنة 🎯<br>مع <span>مستر عبد الله فايد (الجينرال)</span></h2>
+        <p>مش هنقعد نحفظ صفحات ونكرر كلام الكتاب.. إحنا هنفهم كل درس ونربط الأحداث ببعض، وهنحل كتير لحد ما الإجابة تيجي لوحدها!</p>
+        
+        <div class="hero-buttons">
+            <a href="https://docs.google.com/forms/d/1mA4z9Q3GwcpD5JTvIryELaN7W9V8-DfYKElwrzGjE9Q/viewform" target="_blank" class="btn btn-gold">
+                <i class="fa-solid fa-clipboard-list"></i> تسجيل بيانات الحجز
+            </a>
+            <a href="https://wa.me/qr/BIFRDCHMM3P2N1" target="_blank" class="btn btn-whatsapp">
+                <i class="fa-brands fa-whatsapp"></i> تواصل عبر الواتساب
+            </a>
+            <a href="https://t.me/Mr_Abdullah_Fayed" target="_blank" class="btn btn-telegram">
+                <i class="fa-brands fa-telegram"></i> قناة التيليجرام
+            </a>
+        </div>
+    </section>
+
+    <!-- Features Grid Section -->
+    <section class="features">
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fa-solid fa-brain"></i>
+                </div>
+                <h3>فهم ورابط للأحداث</h3>
+                <p>نبتعد تماماً عن الحفظ التلقيني؛ نعتمد على الفهم العميق وربط التفاصيل التاريخية بأسلوب ممتع وسهل.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fa-solid fa-chart-line"></i>
+                </div>
+                <h3>متابعة مستمرة لولي الأمر</h3>
+                <p>تقارير دورية لتحديد نقاط القوة والضعف وخطة عمل واضحة من أول يوم وحتى يوم الامتحان.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fa-solid fa-bullseye"></i>
+                </div>
+                <h3>تدريب مكثف على الأسئلة</h3>
+                <p>حل كميات كبيرة من أفكار الامتحانات حتى يكتسب الطالب الثقة الكاملة ويدخل اللجنة وهو مطمن.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Philosophy Section -->
+    <section class="philosophy">
+        <div class="section-container">
+            <div class="section-title">
+                <h2>لماذا تختار الجينرال؟</h2>
+                <p>رؤيتنا في بناء طالب واثق ومتميز</p>
+            </div>
+
+            <div class="philosophy-content">
+                <div class="ph-box">
+                    <h4><i class="fa-solid fa-user-graduate"></i> للطالب الذكي</h4>
+                    <p>لو عندك تخوف من التاريخ أو حاسس إن المادة حفظ بس، أوعدك إن الطريقة هتتغير تماماً وهتحب المادة وتضمن درجاتها.</p>
+                </div>
+
+                <div class="ph-box">
+                    <h4><i class="fa-solid fa-hands-holding-child"></i> لولي الأمر الفاضل</h4>
+                    <p>الموضوع مش مجرد حضور وانصراف، إحنا شغالين برؤية وهدف واضح لتوفير أفضل بيئة تعليمية تضمن راحة واستفادة ابنك.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action Section -->
+    <section class="cta-section">
+        <div class="cta-card">
+            <h2>جاهز تبدأ رحلة النجاح؟ 🚀</h2>
+            <p>سجل بياناتك الآن في استمارة الحجز وسنقوم بالتواصل معك وإخطارك بكافة التفاصيل ومواعيد البداية.</p>
+            <a href="https://docs.google.com/forms/d/1mA4z9Q3GwcpD5JTvIryELaN7W9V8-DfYKElwrzGjE9Q/viewform" target="_blank" class="btn btn-gold" style="font-size: 1.2rem; padding: 16px 36px;">
+                <i class="fa-solid fa-paper-plane"></i> اضغط هنا لملء استمارة الحجز
+            </a>
+            <div style="margin-top: 25px; color: var(--primary-dark); font-weight: 700;">
+                <i class="fa-solid fa-phone"></i> للاستفسار المباشر: 01016449360
+            </div>
+        </div>
+    </section>
+
+    <!-- Floating Social Buttons -->
+    <div class="floating-social">
+        <a href="https://wa.me/qr/BIFRDCHMM3P2N1" target="_blank" class="float-btn float-wa" title="تواصل عبر الواتساب">
+            <i class="fa-brands fa-whatsapp"></i>
+        </a>
+        <a href="https://t.me/Mr_Abdullah_Fayed" target="_blank" class="float-btn float-tg" title="قناة التيليجرام">
+            <i class="fa-brands fa-telegram"></i>
+        </a>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">أكاديمية الجينرال - Mr. Abdullah Fayed</div>
+            <p>خبير مادة التاريخ والدراسات الاجتماعية للثانوية العامة والبكالوريا</p>
+            
+            <div class="footer-links">
+                <a href="https://wa.me/qr/BIFRDCHMM3P2N1" target="_blank" class="btn btn-whatsapp" style="padding: 8px 18px; font-size: 0.9rem;">
+                    <i class="fa-brands fa-whatsapp"></i> واتساب: 01016449360
+                </a>
+                <a href="https://t.me/Mr_Abdullah_Fayed" target="_blank" class="btn btn-telegram" style="padding: 8px 18px; font-size: 0.9rem;">
+                    <i class="fa-brands fa-telegram"></i> قناة التيليجرام
+                </a>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="copyright">
+                جميع الحقوق محفوظة © 2026 لأكاديمية الجينرال - مستر عبد الله فايد
+            </div>
+            
+            <!-- Designer Contact Button -->
+            <a href="https://prof-designer.vercel.app/" target="_blank" class="designer-btn">
+                <i class="fa-solid fa-wand-magic-sparkles"></i> تواصل مع المصمم
+            </a>
+        </div>
+    </footer>
+
+</body>
+</html>
